@@ -102,7 +102,7 @@ export class OffersCard extends HTMLElement {
           <palmier-animat class="palmier"></palmier-animat>
           <img
             class="product_image"
-            src="../images/product_image.webp"
+            src="./images/product_image.webp"
             alt=""
             srcset=""
           />
